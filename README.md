@@ -1,4 +1,6 @@
-# Qi · Agent UI Perf
+# Agent UI · 对话界面性能优化
+
+基于 Agno Agent UI，按需加载 Markdown，虚拟化长会话列表，并行读取团队和智能体。
 
 Qi（[qhe85266-cyber](https://github.com/qhe85266-cyber)）的作品集前端，基于 [Agno Agent UI](https://github.com/agno-agi/agent-ui)。保留上游 MIT 许可与 Agno 版权，详见 [LICENSE](./LICENSE)。
 
